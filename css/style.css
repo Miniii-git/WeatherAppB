@@ -215,3 +215,81 @@ body {
     flex-direction: column;
   }
 }
+
+/*---------------------------*/
+@media (max-width: 768px) {
+  html,
+  body {
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  body {
+    height: auto;
+    min-height: 100vh;
+  }
+
+  #search {
+    padding: 50px 14px 95px;
+    border-radius: 0 0 28px 28px;
+  }
+
+  #location {
+    width: 38px;
+    margin-right: 8px;
+  }
+
+  #search input {
+    width: 100%;
+    min-width: 0;
+  }
+
+  #weather {
+    width: calc(100% - 24px);
+    bottom: 60px;
+    padding: 22px 14px;
+  }
+
+  #weather h1 {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+
+  #weather #main {
+    flex-wrap: wrap;
+  }
+
+  #weather #main span {
+    margin: 0 12px;
+  }
+
+  #weather #info {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  #forcast {
+    width: calc(100% - 24px);
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  #forcast div {
+    width: 100%;
+    margin-bottom: 0;
+  }
+
+  #modal {
+    position: fixed;
+    height: 100dvh;
+    padding: 16px;
+  }
+
+  #modal > div {
+    width: 100%;
+    max-width: 500px;
+  }
+}
